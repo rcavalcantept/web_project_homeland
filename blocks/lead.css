@@ -1,4 +1,6 @@
 .lead {
+  max-width: 984px;
+  margin: 0 auto;
   padding-top: 90px;
 }
 
@@ -26,6 +28,7 @@
   aspect-ratio: 8 / 5;
   margin-top: 64px;
   object-fit: cover;
+  box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.5);
 }
 
 @media screen and (max-width: 1024px) {

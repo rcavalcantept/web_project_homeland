@@ -1,0 +1,34 @@
+.places {
+  max-width: 984px;
+  margin: 0 auto;
+  padding-top: 92px;
+}
+
+.places__list {
+  display: grid;
+  row-gap: 80px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media screen and (max-width: 1024px) {
+  .places {
+    max-width: none;
+    padding: 88px 24px 0;
+  }
+
+  .places__list {
+    row-gap: 72px;
+  }
+}
+
+@media screen and (max-width: 544px) {
+  .places {
+    padding: 62px 0 0;
+  }
+
+  .places__list {
+    row-gap: 50px;
+  }
+}
